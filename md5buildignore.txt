@@ -30,5 +30,4 @@ XtraStuf.mac/
 /.github/
 /LilyNovelPlayerBallon/
 /tools/
-LICENCE.md
 lnp_screenshot.gif

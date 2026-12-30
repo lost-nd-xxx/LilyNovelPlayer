@@ -1,5 +1,6 @@
 # このファイルは tools/Update-NarInclude.ps1 が作る。手で編集しない。
 # ここに書いたものだけが nar に入る（SSP の .narinclude。書式は gitignore と同じ）。
+/LICENCE.md
 /LilyNovelPlayerBallon/arrow0.png
 /LilyNovelPlayerBallon/arrow1.png
 /LilyNovelPlayerBallon/balloonc0.png
