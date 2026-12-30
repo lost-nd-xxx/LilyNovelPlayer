@@ -12,10 +12,34 @@ MITライセンスを適用します。
 | (c)2026 lost_nd_xxx & omochi-yoichi<br>Released under the MIT license<br>https://opensource.org/license/MIT |
 | :- |
 
+```
+MIT License
+
+Copyright (c) 2026 lost_nd_xxx & omochi-yoichi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
 
 ## 同梱素材のリストと利用条件
 ### 利用条件
-[同梱素材リスト](#同梱素材リスト)に含まれるファイルについては、LNPへに関する物品の制作＆頒布時に限り、以下の条件でご自由にお使いいただけます。
+[同梱素材リスト](#同梱素材リスト)に含まれるファイルについては、LNPに関する物品の制作＆頒布時に限り、以下の条件でご自由にお使いいただけます。
 * 著作者表示不要
 * 加筆・反転等の加工OK
 * 同梱再配布OK
