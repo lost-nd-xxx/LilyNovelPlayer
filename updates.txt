@@ -1,5 +1,5 @@
 charset,UTF-8
-file,LICENCE.md494f7c8085042d1f7fe4cd95451ae311size=10575date=2012-12-21T00:00:00
+file,LICENCE.md0113a15350ad2d65fdcd8a7af4565c3bsize=11665date=2012-12-21T00:00:00
 file,ghost/master/assets/preset/batsu_button.pngd37ac411645ce04ce6aab3b23bbaad11size=585date=2012-12-21T00:00:00
 file,ghost/master/assets/preset/button1.pngfcb734732465ceb4362a9f35d851cd46size=596date=2012-12-21T00:00:00
 file,ghost/master/assets/preset/button1d.pnge6a0ee91b05651aafe807e216524e8dbsize=593date=2012-12-21T00:00:00
@@ -146,7 +146,7 @@ file,ghost/master/dic_menu_config.txt13468af475a0881e09f778aefb279f9esize=1299
 file,ghost/master/dic_menu_gallery.txtc041e065c8a4064bf808c302169aee3asize=11967date=2012-12-21T00:00:00
 file,ghost/master/dic_menu_saveload.txta43e9381a4d088464cb698de11485985size=15240date=2012-12-21T00:00:00
 file,ghost/master/dic_settings_default.txtd50747e57b690cd12d790e20d609739fsize=17953date=2012-12-21T00:00:00
-file,ghost/master/help/hint.html93f5fdd12a2ddcbe627c231150e96670size=36211date=2012-12-21T00:00:00
+file,ghost/master/help/hint.html4cd1248ff0aaec15bccc8a25ad354e4bsize=36214date=2012-12-21T00:00:00
 file,ghost/master/help/src/icon_lily.svg3a362afa263083b2e758de0f4b59c09esize=16147date=2012-12-21T00:00:00
 file,ghost/master/help/src/script.jse2f1a2a64980c68be85f6d6c9df15594size=1175date=2012-12-21T00:00:00
 file,ghost/master/help/src/style.cssb4fcc7fb84cd1c1beb5550bd00ae07a7size=5259date=2012-12-21T00:00:00
@@ -185,7 +185,7 @@ file,ghost/master/scenarios/master/resources/nowloading.png34496fd8636c21075fdf
 file,install.txt31a05f9ff1f9f88a83037542d9b1b775size=124date=2012-12-21T00:00:00
 file,readme.txtc7cc22c7c05e2092a6bc540695cf8a32size=6474date=2012-12-21T00:00:00
 file,shell/master/descript.txtdec7dd7473fd830878a3288a1ae76d55size=2650date=2012-12-21T00:00:00
-file,shell/master/readme.txta3775d0ea06677c2e6df136da9aa77bcsize=10514date=2012-12-21T00:00:00
+file,shell/master/readme.txt94068141dc988e60fd2683e25cc50a0fsize=10517date=2012-12-21T00:00:00
 file,shell/master/surface0.pngf3c05fd22cc194ba19df4866c6c4445csize=2634date=2012-12-21T00:00:00
 file,shell/master/surface10.png87ce87f7ed87138f66c06011e828eeeasize=127date=2012-12-21T00:00:00
 file,shell/master/surfaces.txtc6b0087e7637a81b95864524cf88d8e8size=3254date=2012-12-21T00:00:00
