@@ -1,4 +1,5 @@
 charset,UTF-8
+file,LICENCE.md494f7c8085042d1f7fe4cd95451ae311size=10575date=2012-12-21T00:00:00
 file,ghost/master/assets/preset/batsu_button.pngd37ac411645ce04ce6aab3b23bbaad11size=585date=2012-12-21T00:00:00
 file,ghost/master/assets/preset/button1.pngfcb734732465ceb4362a9f35d851cd46size=596date=2012-12-21T00:00:00
 file,ghost/master/assets/preset/button1d.pnge6a0ee91b05651aafe807e216524e8dbsize=593date=2012-12-21T00:00:00
