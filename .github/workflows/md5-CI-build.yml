@@ -16,3 +16,4 @@ jobs:
       uses: ukatech/ukagaka-mirror-md5-CI-build@v1
       with:
         build-mode: other
+        commit-message: 'chore: 更新ファイルを作り直す'
